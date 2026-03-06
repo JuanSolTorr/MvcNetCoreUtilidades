@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97A79283-5F6B-4507-8E0C-1E81143357FF}|MvcNetCoreUtilidades.csproj|c:\\users\\alumnos mcsd ma\u00F1ana\\source\\repos\\mvcnetcoreutilidades2026\\mvcnetcoreutilidades\\views\\shared\\_menuusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97A79283-5F6B-4507-8E0C-1E81143357FF}|MvcNetCoreUtilidades.csproj|solutionrelative:views\\shared\\_menuusuario.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97A79283-5F6B-4507-8E0C-1E81143357FF}|MvcNetCoreUtilidades.csproj|c:\\users\\alumnos mcsd ma\u00F1ana\\source\\repos\\mvcnetcoreutilidades2026\\mvcnetcoreutilidades\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97A79283-5F6B-4507-8E0C-1E81143357FF}|MvcNetCoreUtilidades.csproj|solutionrelative:views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97A79283-5F6B-4507-8E0C-1E81143357FF}|MvcNetCoreUtilidades.csproj|c:\\users\\alumnos mcsd ma\u00F1ana\\source\\repos\\mvcnetcoreutilidades2026\\mvcnetcoreutilidades\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97A79283-5F6B-4507-8E0C-1E81143357FF}|MvcNetCoreUtilidades.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97A79283-5F6B-4507-8E0C-1E81143357FF}|MvcNetCoreUtilidades.csproj|c:\\users\\alumnos mcsd ma\u00F1ana\\source\\repos\\mvcnetcoreutilidades2026\\mvcnetcoreutilidades\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{97A79283-5F6B-4507-8E0C-1E81143357FF}|MvcNetCoreUtilidades.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97A79283-5F6B-4507-8E0C-1E81143357FF}|MvcNetCoreUtilidades.csproj|c:\\users\\alumnos mcsd ma\u00F1ana\\source\\repos\\mvcnetcoreutilidades2026\\mvcnetcoreutilidades\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97A79283-5F6B-4507-8E0C-1E81143357FF}|MvcNetCoreUtilidades.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:28:13.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T08:27:10.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LogIn.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\Views\\Home\\LogIn.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\LogIn.cshtml",
+              "ToolTip": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\Views\\Home\\LogIn.cshtml",
+              "RelativeToolTip": "Views\\Home\\LogIn.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T08:25:12.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:24:02.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_MenuUsuario.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\Views\\Shared\\_MenuUsuario.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_MenuUsuario.cshtml",
+              "ToolTip": "C:\\Users\\Alumnos MCSD Ma\u00F1ana\\source\\repos\\MvcNetCoreUtilidades2026\\MvcNetCoreUtilidades\\Views\\Shared\\_MenuUsuario.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_MenuUsuario.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-06T08:19:37.844Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
